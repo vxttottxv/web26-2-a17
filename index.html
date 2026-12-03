@@ -167,7 +167,7 @@
                 const folders = {};
 
                 data.tree.forEach(item => {
-                    const m = item.path.match(/^([^/]+)\/([^/]+\.html)$/);
+                const m = item.path.match(/^([^/]+)\/([^/]+\.(html|pdf|docx))$/);
                     if (!m) return;
                     if (!folders[m[1]]) folders[m[1]] = [];
                     folders[m[1]].push(m[2]);
