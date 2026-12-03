@@ -13,8 +13,13 @@
                     background: 'red',
                     color: 'white'
                 });
-            })
-        })
+            }, function(){
+                $(this).css({
+                    background: '',
+                    color: ''
+                });
+            });
+        });    
     </script>
 </head>
 

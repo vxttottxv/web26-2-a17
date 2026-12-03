@@ -15,7 +15,7 @@
                 let value = $('input').val();
 
                 //유효성을 검사합니다.
-                if(value replace(/[가-힣]/g,"").length == 0) {
+                if(value.replace(/[가-힣]/g,"").length == 0) {
                     //유효성 검사 통과
                     alert('과정을 진행합니다.');
                 }else{
