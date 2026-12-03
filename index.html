@@ -2,96 +2,240 @@
 <html lang="ko">
 <head>
     <meta charset="UTF-8">
-    <menu name="viewport" content="user-scalable=no, initial-scale=1.0, width=device-width, minimum-scale=1.0, maximum-scale=1.0">
-    
+    <meta name="viewport" content="user-scalable=no, initial-scale=1.0, width=device-width, minimum-scale=1.0, maximum-scale=1.0">
     <title>Jerin's Homepage</title>
     <style>
-        a{text-decoration: none;}
-        body {background-color: #373636;}
-        *{color: #ffffff;}
+        * { color: #ffffff; box-sizing: border-box; }
+        body {
+            background-color: #373636;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+        a { text-decoration: none; }
+
+
+        #header { text-align: center; margin-bottom: 30px; }
+        #header h1 { margin: 0 0 10px; }
+        #header p { color: #cfcfcf; font-style: italic; }
+        #header img {
+            max-width: 100%;
+            width: 500px;
+            border-radius: 12px;
+            margin-top: 15px;
+        }
+
+     
+        #nav {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            background-color: #373636;
+            border-top: 1px solid #777777;
+            border-bottom: 1px solid #777777;
+            margin-bottom: 30px;
+        }
+        .menu { position: relative; }
+
+   
+        .menu > button {
+            background: none;
+            border: none;
+            padding: 22px 30px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+      
+        .menu:hover > button,
+        .menu.open > button {
+            background-color: black;
+            color: #ffffff;
+        }
+
+  
+             
+        .dropdown {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            min-width: 100%;
+            background-color: #000000;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+        }
+        .menu:hover .dropdown,
+        .menu.open .dropdown { display: block; }
+
+        .dropdown button {
+            display: block;
+            width: 100%;
+            background: none;
+            border: none;
+            padding: 12px 20px;
+            font-size: 18px;
+            white-space: nowrap;
+            cursor: pointer;
+            color: #ffffff;
+        }
+        .dropdown button:hover { background-color: #333333; }
+
+
+        .box {
+            background-color: #424141;
+            border: 1px solid #555555;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 25px;
+            scroll-margin-top: 90px; 
+        }
+        .box h2 { margin: 0 0 15px; }
+
+
+        .link-list a {
+            display: block;
+            background-color: #4d4c4c;
+            border: 1px solid #5e5d5d;
+            border-radius: 8px;
+            padding: 12px 15px;
+            margin-bottom: 8px;
+            transition: background-color 0.2s;
+        }
+        .link-list a:hover { background-color: #5e5d5d; }
+
+
+        #footer {
+            border-top: 1px solid #555555;
+            padding-top: 15px;
+            text-align: right;
+        }
+        #footer p { margin: 4px 0; color: #cfcfcf; }
+
+
+        @media (max-width: 600px) {
+            .menu > button { padding: 16px 14px; font-size: 16px; }
+        }
     </style>
 </head>
 <body>
-    <h1>Growing with HTML: Jerin's Diary</h1>
-    <p> The beautiful thing about learning is that no one can take it away from you.</p>
-    <hr>
-    <img src="Assignment/IMG_1934.JPG"width="500"><br>
+    <div id="header">
+        <h1>Growing with HTML: Jerin's Diary</h1>
+        <p>The beautiful thing about learning is that no one can take it away from you.</p>
+        <img src="Assignment/IMG_1934.JPG" alt="Jerin">
+    </div>
 
-    <hr>
-    <h2>-Chapter2-</h2><br>
-    <a href="Chapter2/1주석.html">1주석.html</a><br>
-    <a href="Chapter2/2HTMLPagewihtsyle.html">2HTMLPagewihtsyle.html</a><br>
-    <a href="Chapter2/4HTMLpageWithLink.html">4HTMLpageWithLink.html</a><br>
-    <a href="Chapter2/5THMLPageWithLink.html">5THMLPageWithLink.html</a><br>
-    <a href="Chapter2/7HTML_PageWithError.html">7HTML_PageWithError.html</a><br>
-    <a href="Chapter2/8HTMLPageWithError.html">8HTMLPageWithError.html</a><br><br>
+   
+    <div id="nav"></div>
 
-     <hr>
-     <h2>-Chapter3-</h2><br>
-    <a href="Chapter3/1text_header.html">1text_header.html</a><br>
-    <a href="Chapter3/3text_content.html">3text_content.html</a><br>
-    <a href="Chapter3/5_text_anchor.html">5_text_anchor.html</a><br>
-    <a href="Chapter3/10nested_list.html">10nested_list.html</a><br>
-    <a href="Chapter3/11table_header.html">11table_header.html</a><br>
-    <a href="Chapter3/12table_cell.html">12table_cell.html</a><br>
-    <a href="Chapter3/13table_span.html">13table_span.html</a><br>
-    <a href="Chapter3/14image_basic.html">14image_basic.html</a><br><br>
+  
+    <div id="list">목록 불러오는 중...</div>
 
-    <hr>
-    <h2>-Chapter4-</h2><br>
-    <a href="Chapter4/1form_basic.html">1form_basic.html</a><br>
-    <a href="Chapter4/2note_form.html">2note_form.html</a><br>
-    <a href="Chapter4/4form_selectBasic.html">4form_selectBasic.html</a><br>
-    <a href="Chapter4/8note_textarea.html">8note_textarea.html</a><br>
-    <a href="Chapter4/9space_block.html">9space_block.html</a><br>
-    <a href="Chapter4/12space_semanticLess.html">12space_semanticLess.html</a><br>
-    <a href="Chapter4/13space_semantic.html">13space_semantic.html</a><br><br>
+    <div id="footer">
+        <p>학번: 2026108150</p>
+        <p>이름: 윤제린</p>
+    </div>
 
-    <hr>
-    <h2>-Chapter5-</h2><br>
-    <a href="Chapter5 /1selector_tagidclass.html">1selector_tagidclass.html</a><br>
-    <a href="Chapter5 /9attribute_basic.html">9attribute_basic.html</a><br>
-    <a href="Chapter5 /11desc_descedants.html">11desc_descedants.html</a><br>
-    <a href="Chapter5 /14etc_action.html">14etc_action.html</a><br>
-    <a href="Chapter5 /15etc_state.html">15etc_state.html</a><br>
-    <a href="Chapter5 /16etc_structure.html">16etc_structure.html</a><br>
-    <a href="Chapter5 /17etc_structureFalse.html">17etc_structureFalse.html</a><br>
-    <a href="Chapter5 /19CSSUnit_basic.html">19CSSUnit_basic.html</a><br><br>
+    <script>
+        const USER = "vxttottxv";
+        const REPO = "web26-2-a17";
+        const BRANCH = "main";
+
+       
+        const num = s => { const m = s.match(/\d+/); return m ? parseInt(m[0]) : 9999; };
+        const byNum = (a, b) => num(a) - num(b) || a.localeCompare(b);
+        const isChapter = name => /^chapter/i.test(name);
+
+        
+        const names = { "Assignment": "Assignment" };
+
+      
+        const categories = [
+            { name: "HTML",       match: f => isChapter(f) && num(f) >= 2 && num(f) <= 4 },
+            { name: "CSS",        match: f => isChapter(f) && num(f) >= 5 && num(f) <= 8 },
+            { name: "JavaScript", match: f => isChapter(f) && num(f) >= 9 && num(f) <= 11 },
+            { name: "Assignment", match: f => !isChapter(f) }
+        ];
+
     
+        const titleOf = folder => isChapter(folder) ? `${num(folder)}주차` : (names[folder] || folder.trim());
+        const shortOf = folder => isChapter(folder) ? String(num(folder)).padStart(2, "0") : (names[folder] || folder.trim());
 
-    <hr>
-    <h2>-Chapter6-</h2><br>
-    <a href="Chapter6/1_box_widthHeight.html">1_box_widthHeight.html</a><br>
-    <a href="Chapter6/5border_basic.html">5border_basic.html</a><br>
-    <a href="Chapter6/8display_none.html">8display_none.html</a><br>
-    <a href="Chapter6/14background_image.html">14background_image.html</a><br>
-    <a href="Chapter6/19background_repeatNone.html">19background_repeatNone.html</a><br><br>
-    
-    <hr>
-    <h2>-Chapter7-</h2><br>
-    <a href="Chapter7/1floatWithOverflow1.html">1floatWithOverflow1.html</a><br>
-    <a href="Chapter7/2noteclear.html">2noteclear.html</a><br>
-    <a href="Chapter7/2noteclear.html">2noteclear.html</a><br>
-    <a href="Chapter7/3marginWidth.html">3marginWidth.html</a><br>
-    <a href="Chapter7/4oneTrueLayout.html">4oneTrueLayout.html</a><br>
-    <a href="Chapter7/5note_flex.html">5note_flex.html</a><br>
-    <a href="Chapter7/6absolutePosition.html">6absolutePosition.html</a><br>
-    <a href="Chapter7/7absolutePosition_align.html">w7absolutePosition_align.html</a><br>
-    <a href="Chapter7/8fixedBar.html">8fixedBar.html</a><br><br>
+        fetch(`https://api.github.com/repos/${USER}/${REPO}/git/trees/${BRANCH}?recursive=1`)
+            .then(res => res.json())
+            .then(data => {
+                const folders = {};
 
-    <hr>
-    <h2>-Chapter8-</h2><br>
-    <a href="Chapter8/9pattern1.html">9pattern1.html</a><br>
-    <a href="Chapter8/10pattern2.html">10pattern2.html</a><br>
-    <a href="Chapter8/11pattern3.html">11pattern3.html</a><br>
-    <a href="Chapter8/12pattern4.html">12pattern4.html</a><br>
+                data.tree.forEach(item => {
+                    const m = item.path.match(/^([^/]+)\/([^/]+\.html)$/);
+                    if (!m) return;
+                    if (!folders[m[1]]) folders[m[1]] = [];
+                    folders[m[1]].push(m[2]);
+                });
 
-    <hr>
-    <h2>-Assignment-</h2>
-    <a href="Assignment/p120_122.html">p120_122.html</a><br>
-    <a href="Assignment/p279_290.html">p279_290.html</a><br>
+             
+                const order = Object.keys(folders).sort((a, b) => {
+                    if (isChapter(a) !== isChapter(b)) return isChapter(a) ? -1 : 1;
+                    return byNum(a, b);
+                });
 
+             
+                let html = "";
+                order.forEach((folder, i) => {
+                    html += `<div class="box" id="box-${i}"><h2>${titleOf(folder)}</h2><div class="link-list">`;
+                    folders[folder].sort(byNum).forEach(file => {
+                        html += `<a href="${encodeURI(folder + "/" + file)}">${file}</a>`;
+                    });
+                    html += `</div></div>`;
+                });
+                document.getElementById("list").innerHTML = html;
 
+              
+                const nav = document.getElementById("nav");
 
+                categories.forEach(cat => {
+                    if (!order.some(cat.match)) return; 
+
+                    const menu = document.createElement("div");
+                    menu.className = "menu";
+
+                    const top = document.createElement("button");
+                    top.textContent = cat.name;
+                
+                    top.onclick = () => {
+                        const wasOpen = menu.classList.contains("open");
+                        nav.querySelectorAll(".menu").forEach(m => m.classList.remove("open"));
+                        if (!wasOpen) menu.classList.add("open");
+                    };
+
+                    const drop = document.createElement("div");
+                    drop.className = "dropdown";
+
+                    order.forEach((folder, i) => {
+                        if (!cat.match(folder)) return;
+                        const item = document.createElement("button");
+                        item.textContent = titleOf(folder);
+                        item.onclick = () => {
+                            menu.classList.remove("open");
+                            document.getElementById(`box-${i}`).scrollIntoView({ behavior: "smooth" });
+                        };
+                        drop.appendChild(item);
+                    });
+
+                    menu.appendChild(top);
+                    menu.appendChild(drop);
+                    nav.appendChild(menu);
+                });
+
+                document.addEventListener("click", e => {
+                    if (!nav.contains(e.target)) {
+                        nav.querySelectorAll(".menu").forEach(m => m.classList.remove("open"));
+                    }
+                });
+            })
+            .catch(() => {
+                document.getElementById("list").textContent = "목록을 불러오지 못했어요.";
+            });
+    </script>
 </body>
 </html>
